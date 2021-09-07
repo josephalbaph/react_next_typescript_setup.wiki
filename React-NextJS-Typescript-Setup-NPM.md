@@ -29,13 +29,11 @@ _axe-core is an accessibility test engine_
 ### overwrite tsconfig.json
 
 [tsconfig.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/tsconfig.json)
-## ESLint Dependency
-### Add eslint dependency
-`yarn add -D eslint`
+## ESLint 
 ### Initialize eslint
 `npx eslint --init`
 
-How would you like to use ELLint? ...
+How would you like to use ESLint? ...
 * To check syntax, find problems, and enforce code style
 
 What type of modules does your project use?
@@ -62,9 +60,6 @@ What format do you want your config file to be in? ...
 
 Would your like to install them now with npm? 
 * Yes
-
-### Delete package.json.lock
-`rm package.json.lock`
 
 ### Add .eslintignore
 [.eslintignore](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintignore)
