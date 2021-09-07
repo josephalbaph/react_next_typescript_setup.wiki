@@ -116,3 +116,6 @@ Click on Node.js: Attach
 ### Add .vscode to .gitignore
 `.vscode`
 
+## Install jest
+### Add jest dependencies
+`npm i --save-dev jest @types/jest @testing-library/react @testing-library/jest-dom @testing-library/user-event`
