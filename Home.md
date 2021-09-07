@@ -6,12 +6,19 @@ Reference:
 
 [Github Reference](https://github.com/leoroese/blog-tube/tree/main/packages/next-ts-frontend)
 
-## Step 1. Set up project
+## Set up project
 `yarn create next-app next-ts-frontend`
-## Step 2. Go to next-app folder
+## Go to next-app folder
 `cd next-app`
 
 _Never name a file in the public directory with the a filename found in the pages directory_
-## Step 3. Add dependencies
-### axe-core
+## Add dependencies
+`yarn add -D typescript ts-node @types/node @types/react`
+### axe-core 
+_axe-core is an accessibility test engine_
+
 `yarn add -D axe-core`
+
+### typescript dependencies
+`yarn add -D typescript ts-node @types/node @types/react @types/react-dom`
+
