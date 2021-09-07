@@ -96,3 +96,9 @@ import '@styles/globals.css'
 
 ## Open VSCode in app directory
 `code .`
+
+## cross-env
+### Add cross-dev
+`npm i cross-env`
+### Change script line in package.json
+`"dev": "cross-env NODE_OPTIONS='--inspect' next dev",`
