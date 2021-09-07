@@ -21,14 +21,21 @@ Reference:
 _Never name a file in the public directory with the a filename found in the pages directory_
 ## Add node dependencies
 `npm i --save-dev ts-node @types/node @types/react-dom`
+### Add prettier dependency
+`npm i --save-dev prettier`
+### Additional eslint plug-ins
+`npm i --save-dev eslint-plugin-prettier eslint-config-prettier`
+
 ### axe-core (optional) 
 _axe-core is an accessibility test engine_
 
 `npm i --save-dev axe-core`
 
-### overwrite tsconfig.json
+## Prettier Dependency
+### Add .prettierrc
+[.prettierrc](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.prettierrc)
+## Finalize Eslint 
 
-[tsconfig.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/tsconfig.json)
 ## ESLint 
 ### Initialize eslint
 `npx eslint --init`
@@ -61,23 +68,22 @@ What format do you want your config file to be in? ...
 Would your like to install them now with npm? 
 * Yes
 
+### eslint 
+`npm i --save-dev eslint-config-airbnb-typescript`
+
 ### Add .eslintignore
 [.eslintignore](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintignore)
 
-## Prettier Dependency
-### Add prettier dependency
-`npm i --save-dev prettier`
-### Add .prettierrc
-[.prettierrc](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.prettierrc)
-## Finalize Eslint 
-### Additional eslint plug-ins
-`yarn add -D eslint-plugin-prettier eslint-config-prettier`
+### overwrite tsconfig.json
+
+[tsconfig.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/tsconfig.json)
+
 
 Allow statements like this
 
 import '@styles/globals.css'
 
-`yarn add -D eslint-import-resolver-typescript`
+`npm i --save-dev eslint-import-resolver-typescript`
 
 ## Convert to tsx 
 [/src/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/_app.tsx)
