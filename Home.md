@@ -33,8 +33,8 @@ _axe-core is an accessibility test engine_
 ### overwrite tsconfig.json
 
 [tsconfig.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/tsconfig.json)
-## ESLint 
-###Add eslint dependency
+## ESLint Dependency
+### Add eslint dependency
 `yarn add -D eslint`
 ### Initialize eslint
 `npx eslint --init`
@@ -70,7 +70,20 @@ Would your like to install them now with npm?
 ### Delete package.json.lock
 `rm package.json.lock`
 
-### Check .eslintrc.json
-[.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
 ### Add .eslintignore
 [.eslintignore](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintignore)
+
+## Prettier Dependency
+### Add prettier dependency
+`yarn add -D prettier`
+### Add .prettierrc
+[.prettierrc](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.prettierrc)
+## Finalize Eslint 
+### Additional eslint plug-ins
+`yarn add -D eslint-plugin-prettier eslint-config-prettier`
+### .eslintrc.json
+[.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
+## Convert to tsx 
+[/src/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/_app.tsx)
+
+
