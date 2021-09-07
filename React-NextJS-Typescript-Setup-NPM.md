@@ -125,5 +125,5 @@ Click on Node.js: Attach
 [jest.setup.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/jest.setup.ts)
 ### Add jest config file
 [jest.config.js](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/jest.config.js)
-### Add identity-object-proxy (?)
-`npm i --save-dev identity-object-proxy`
+### Add identity-obj-proxy (?)
+`npm i --save-dev identity-obj-proxy`
