@@ -7,7 +7,10 @@ Reference:
 [Github Reference](https://github.com/leoroese/blog-tube/tree/main/packages/next-ts-frontend)
 
 ## Prerequisites
-Install ESLint extansion by Dirk Baeumer in VS Code.
+### Install VS Code extensions
+* ESLint by Dirk Baeumer
+* Prettier - Code Formatter
+
 ## Set up project
 `yarn create next-app next-ts-frontend`
 ## Go to next-app folder
@@ -67,4 +70,7 @@ Would your like to install them now with npm?
 ### Delete package.json.lock
 `rm package.json.lock`
 
-### Check eslintrc.js
+### Check .eslintrc.json
+[.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
+### Add .eslintignore
+[.eslintignore](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintignore)
