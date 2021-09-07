@@ -69,7 +69,7 @@ Would your like to install them now with npm?
 * Yes
 
 ### eslint 
-`npm i --save-dev eslint-config-airbnb-typescript`
+`npm i --save-dev eslint-config-airbnb-typescript eslint-plugin-eslint-comments eslint-plugin-promise eslint-plugin-unicorn`
 
 ### Add .eslintignore
 [.eslintignore](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintignore)
