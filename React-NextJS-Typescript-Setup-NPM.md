@@ -74,7 +74,6 @@ import '@styles/globals.css'
 
 `npm i --save-dev eslint-import-resolver-typescript`
 
-
 ### Add .eslintignore
 [.eslintignore](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintignore)
 
@@ -88,11 +87,12 @@ import '@styles/globals.css'
 ### Overwrite .eslintrc.json
 [.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
 
-
-## Overwrite to tsx 
+### Overwrite to tsx 
 [/src/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/_app.tsx)
 
 [/src/pages/index.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/index.tsx)
 
 [/src/pages/api/hello.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/api/hello.ts)
 
+## Open VSCode in app directory
+`code .`
