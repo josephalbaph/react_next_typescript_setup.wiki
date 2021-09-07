@@ -63,3 +63,8 @@ What format do you want your config file to be in? ...
 
 Would your like to install them now with npm? 
 * Yes
+
+### Delete package.json.lock
+`rm package.json.lock`
+
+### Check eslintrc.js
