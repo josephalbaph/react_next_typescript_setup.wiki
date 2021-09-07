@@ -13,23 +13,18 @@ Reference:
 * Prettier - Code Formatter
 
 ## Set up project
+### npx create-next-app
 `npx create-next-app --ts next-ts-frontend`
-## Go to next-app folder
+### change directory
 `cd next-ts-frontend`
 
 _Never name a file in the public directory with the a filename found in the pages directory_
-## Add dependencies
-`yarn add -D typescript ts-node @types/node @types/react`
-### axe-core 
+## Add node dependencies
+`npm i --save-dev ts-node @types/node @types/react-dom`
+### axe-core (optional) 
 _axe-core is an accessibility test engine_
 
-`yarn add -D axe-core`
-
-### typescript dependencies
-`yarn add -D typescript ts-node @types/node @types/react @types/react-dom`
-
-## Create ts.config file
-`npx tsc init`
+`npm i --save-dev axe-core`
 
 ### overwrite tsconfig.json
 
