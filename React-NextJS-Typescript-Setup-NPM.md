@@ -13,9 +13,9 @@ Reference:
 * Prettier - Code Formatter
 
 ## Set up project
-`npx create-next-app --typescript`
+`npx create-next-app --ts next-ts-frontend`
 ## Go to next-app folder
-`cd next-app`
+`cd next-ts-frontend`
 
 _Never name a file in the public directory with the a filename found in the pages directory_
 ## Add dependencies
