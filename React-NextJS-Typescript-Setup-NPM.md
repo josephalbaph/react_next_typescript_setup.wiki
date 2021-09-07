@@ -31,9 +31,6 @@ _axe-core is an accessibility test engine_
 
 `npm i --save-dev axe-core`
 
-## Prettier Dependency
-### Add .prettierrc
-[.prettierrc](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.prettierrc)
 ## Finalize Eslint 
 
 ## ESLint 
@@ -63,13 +60,20 @@ Which style guide do you want to follow? ...
 * Airbnb: https://github.com/airbnb/javascript
 
 What format do you want your config file to be in? ...
-* Javascript
+* JSON
 
 Would your like to install them now with npm? 
 * Yes
 
-### eslint 
+### Additional ESlint dependencies
 `npm i --save-dev eslint-config-airbnb-typescript eslint-plugin-eslint-comments eslint-plugin-promise eslint-plugin-unicorn`
+
+Allow statements like this
+
+import '@styles/globals.css'
+
+`npm i --save-dev eslint-import-resolver-typescript`
+
 
 ### Add .eslintignore
 [.eslintignore](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintignore)
@@ -78,12 +82,8 @@ Would your like to install them now with npm?
 
 [tsconfig.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/tsconfig.json)
 
-
-Allow statements like this
-
-import '@styles/globals.css'
-
-`npm i --save-dev eslint-import-resolver-typescript`
+### Add .prettierrc
+[.prettierrc](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.prettierrc)
 
 ## Convert to tsx 
 [/src/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/_app.tsx)
