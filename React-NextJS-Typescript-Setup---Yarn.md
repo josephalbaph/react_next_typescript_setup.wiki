@@ -15,7 +15,7 @@ Reference:
 ## Set up project
 `yarn create next-app next-ts-frontend`
 ## Go to next-app folder
-`cd next-app`
+`cd next-ts-frontend`
 
 _Never name a file in the public directory with the a filename found in the pages directory_
 ## Add dependencies
