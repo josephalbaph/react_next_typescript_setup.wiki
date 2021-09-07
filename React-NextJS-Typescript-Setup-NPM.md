@@ -133,3 +133,5 @@ Click on Node.js: Attach
 `mkdir src`
 ### Add add.ts
 [add.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/add.ts)
+
+[add.test.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/add.test.ts)
