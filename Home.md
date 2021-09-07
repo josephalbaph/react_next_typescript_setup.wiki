@@ -12,3 +12,6 @@ Reference:
 `cd next-app`
 
 _Never name a file in the public directory with the a filename found in the pages directory_
+## Step 3. Add dependencies
+### axe-core
+`yarn add -D axe-core`
