@@ -13,7 +13,7 @@ Reference:
 * Prettier - Code Formatter
 
 ## Set up project
-`yarn create next-app next-ts-frontend`
+`npx create-next-app --typescript`
 ## Go to next-app folder
 `cd next-app`
 
