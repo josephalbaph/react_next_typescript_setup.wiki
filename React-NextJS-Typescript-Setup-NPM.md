@@ -66,7 +66,7 @@ Would your like to install them now with npm?
 
 ## Prettier Dependency
 ### Add prettier dependency
-`yarn add -D prettier`
+`npm i --save-dev prettier`
 ### Add .prettierrc
 [.prettierrc](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.prettierrc)
 ## Finalize Eslint 
