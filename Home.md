@@ -81,11 +81,19 @@ Would your like to install them now with npm?
 ## Finalize Eslint 
 ### Additional eslint plug-ins
 `yarn add -D eslint-plugin-prettier eslint-config-prettier`
-### .eslintrc.json
-[.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
+
+Allow statements like this
+
+import '@styles/globals.css'
+
+`yarn add -D eslint-import-resolver-typescript`
+
 ## Convert to tsx 
 [/src/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/_app.tsx)
 
 [/src/pages/index.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/index.tsx)
 
 [/src/pages/api/hello.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/api/hello.ts)
+### .eslintrc.json
+[.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
+
