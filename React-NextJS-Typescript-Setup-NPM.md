@@ -102,3 +102,17 @@ import '@styles/globals.css'
 `npm i cross-env`
 ### Change script line in package.json
 `"dev": "cross-env NODE_OPTIONS='--inspect' next dev",`
+## Setup Debug
+Click on VSCode Debug button
+
+Click on create a launch.json file
+
+Click on Chrome
+
+Click on Add Configuration
+
+Click on Node.js: Attach
+
+### Add .vscode to .gitignore
+`.vscode`
+
