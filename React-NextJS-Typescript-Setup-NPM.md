@@ -119,3 +119,7 @@ Click on Node.js: Attach
 ## Install jest
 ### Add jest dependencies
 `npm i --save-dev jest @types/jest @testing-library/react @testing-library/jest-dom @testing-library/user-event`
+### Add .babelrc
+[.babelrc](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.babelrc)
+### Add jest setup file
+[jest.setup.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/jest.setup.ts)
