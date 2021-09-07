@@ -86,4 +86,6 @@ Would your like to install them now with npm?
 ## Convert to tsx 
 [/src/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/_app.tsx)
 
+[/src/pages/index.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/index.tsx)
+
 
