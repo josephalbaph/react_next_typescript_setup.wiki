@@ -28,7 +28,8 @@ _axe-core is an accessibility test engine_
 `npx tsc init`
 
 ### overwrite tsconfig.json
-{
+
+`{
   "compilerOptions": {
     /* Paths */
     "baseUrl": ".",
@@ -55,6 +56,7 @@ _axe-core is an accessibility test engine_
     "resolveJsonModule": true,
     "isolatedModules": true,
 
+
     /* Additional */
     "strict": true,
     "noEmit": true,
@@ -70,3 +72,4 @@ _axe-core is an accessibility test engine_
     "node_modules", "dist", "coverage", ".next"
   ]
 }
+`
