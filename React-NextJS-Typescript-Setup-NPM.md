@@ -78,19 +78,21 @@ import '@styles/globals.css'
 ### Add .eslintignore
 [.eslintignore](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintignore)
 
-### overwrite tsconfig.json
-
-[tsconfig.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/tsconfig.json)
-
 ### Add .prettierrc
 [.prettierrc](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.prettierrc)
 
-## Convert to tsx 
+### Overwrite tsconfig.json
+
+[tsconfig.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/tsconfig.json)
+
+### Overwrite .eslintrc.json
+[.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
+
+
+## Overwrite to tsx 
 [/src/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/_app.tsx)
 
 [/src/pages/index.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/index.tsx)
 
 [/src/pages/api/hello.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/api/hello.ts)
-### .eslintrc.json
-[.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
 
