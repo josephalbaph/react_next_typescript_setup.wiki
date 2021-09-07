@@ -127,7 +127,10 @@ Click on Node.js: Attach
 [jest.config.js](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/jest.config.js)
 ### Add identity-obj-proxy (?)
 `npm i --save-dev identity-obj-proxy`
-
+### Add test to package.json
+`    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"`
 ## Jest
 ### create src directory
 `mkdir src`
