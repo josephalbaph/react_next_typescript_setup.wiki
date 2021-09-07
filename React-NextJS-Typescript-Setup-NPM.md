@@ -123,3 +123,5 @@ Click on Node.js: Attach
 [.babelrc](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.babelrc)
 ### Add jest setup file
 [jest.setup.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/jest.setup.ts)
+### Add jest config file
+[jest.config.js](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/jest.config.js)
