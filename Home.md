@@ -88,4 +88,4 @@ Would your like to install them now with npm?
 
 [/src/pages/index.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/index.tsx)
 
-
+[/src/pages/api/hello.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/api/hello.ts)
