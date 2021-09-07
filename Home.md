@@ -1,4 +1,5 @@
-# react_next_typescript_setup wiki
+# React NextJS Typescript Setup wiki
+## Yarn version
 
 Reference:
 
