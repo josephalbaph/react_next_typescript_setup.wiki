@@ -88,11 +88,11 @@ import '@styles/globals.css'
 [.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
 
 ### Overwrite to tsx 
-[/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/pages/_app.tsx)
+[/src/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/_app.tsx)
 
-[/pages/index.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/pages/index.tsx)
+[/src/pages/index.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/index.tsx)
 
-[/pages/api/hello.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/pages/api/hello.ts)
+[/src/pages/api/hello.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/api/hello.ts)
 
 ## Open VSCode in app directory
 `code .`
@@ -135,6 +135,6 @@ Click on Node.js: Attach
 ### create src directory
 `mkdir src`
 ### Add add.ts
-[add.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/add.ts)
+[/src/pages/add.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/add.ts)
 
-[add.test.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/add.test.ts)
+[/src/pages/add.test.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/add.test.ts)
