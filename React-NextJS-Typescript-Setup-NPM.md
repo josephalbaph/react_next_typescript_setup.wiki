@@ -144,3 +144,5 @@ Click on Node.js: Attach
 ### Add hello-world.tsx
 [/src/components/hello-world.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/components/hello-world.tsx)
 
+[/src/components/hello-world.test.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/components/hello-world.test.tsx)
+
