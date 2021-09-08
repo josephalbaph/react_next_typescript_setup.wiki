@@ -88,11 +88,11 @@ import '@styles/globals.css'
 [.eslintrc.json](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/.eslintrc.json)
 
 ### Overwrite to tsx 
-[/src/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/_app.tsx)
+[/pages/_app.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/pages/_app.tsx)
 
-[/src/pages/index.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/index.tsx)
+[/pages/index.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/pages/index.tsx)
 
-[/src/pages/api/hello.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/api/hello.ts)
+[/pages/api/hello.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/pages/api/hello.ts)
 
 ## Open VSCode in app directory
 `code .`
