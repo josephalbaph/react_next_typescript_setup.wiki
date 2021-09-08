@@ -138,3 +138,9 @@ Click on Node.js: Attach
 [/src/pages/add.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/add.ts)
 
 [/src/pages/add.test.ts](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/pages/add.test.ts)
+### Run test
+`npm run test`
+## React Texting Components
+### Add hello-world.tsx
+[/src/components/hello-world.tsx](https://raw.githubusercontent.com/josephalbaph/react_next_typescript_setup/main/src/components/hello-world.tsx)
+
